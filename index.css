@@ -1,0 +1,23 @@
+/* src/index.css */
+
+/* Make images inside cards behave nicely */
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Reduce card title line-height on small screens */
+@media (max-width: 576px) {
+  .card-title {
+    font-size: 1rem;
+  }
+}
+
+/* Improve spacing for small screens */
+.container {
+  max-width: 1200px;
+}
+
+/* Make the ratio element not overflow in older browsers */
+.ratio img {
+  display: block;
+}
